@@ -1,0 +1,6 @@
+{
+  "name": "Buscador Inteligente de Ofertas",
+  "description": "Un buscador universal inteligente de ofertas, cupones, juegos y cursos con comparador de precios, alerta de precios, historiales de costo y recomendador por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
